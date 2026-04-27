@@ -108,30 +108,49 @@ public class Main{
         // TODO Mortgage calculator
         // 1. Create a mortgage calculator which takes Principal, annual interest rate and period in years as input and returns mortgage calculator
         // Use Math.pow class for calculating power
-        Scanner scanner = new Scanner(System.in);
-        final int MONTHS_IN_YEAR = 12;
-        final int PERCENTAGE = 100;
-        System.out.print("Enter Principal Amount: ");
-        int principal = scanner.nextInt();
+//        Scanner scanner = new Scanner(System.in);
+//        final int MONTHS_IN_YEAR = 12;
+//        final int PERCENTAGE = 100;
+//        System.out.print("Enter Principal Amount: ");
+//        int principal = scanner.nextInt();
+//
+//        System.out.print("Enter Annual Interest Rate: ");
+//        float interestRate = scanner.nextFloat();
+//        float interestRateInPerc = interestRate / PERCENTAGE;
+//        float monthlyInterestRate = interestRateInPerc / MONTHS_IN_YEAR;
+//        System.out.println("Interest Rate is: "+ NumberFormat.getPercentInstance().format(interestRateInPerc));
+//
+//        System.out.print("Enter Number of years: ");
+//        byte years = scanner.nextByte();
+//        int numberOfMonths = years * MONTHS_IN_YEAR;
+//
+//        int numberOfPayments = numberOfMonths;
+//
+//        // Mortgage formula
+//        double mortgage = principal *
+//                (monthlyInterestRate * Math.pow(1 + monthlyInterestRate, numberOfPayments)) /
+//                (Math.pow(1 + monthlyInterestRate, numberOfPayments) - 1);
+//        String mortgageValue = NumberFormat.getCurrencyInstance().format(mortgage);
+//
+//        System.out.println("Monthly Mortgage Payment is: "+ mortgageValue);
 
-        System.out.print("Enter Annual Interest Rate: ");
-        float interestRate = scanner.nextFloat();
-        float interestRateInPerc = interestRate / PERCENTAGE;
-        float monthlyInterestRate = interestRateInPerc / MONTHS_IN_YEAR;
-        System.out.println("Interest Rate is: "+ NumberFormat.getPercentInstance().format(interestRateInPerc));
+        // For loop in Java
+        for(int i=0;i < 5;i++){
+            System.out.println("Value of i is: "+ i );
+        }
 
-        System.out.print("Enter Number of years: ");
-        byte years = scanner.nextByte();
-        int numberOfMonths = years * MONTHS_IN_YEAR;
+        // While loop
+        int j = 0;
+        while(j < 5){
+            System.out.println("Value of j is: "+ j );
+            j++;
+        }
 
-        int numberOfPayments = numberOfMonths;
-
-        // Mortgage formula
-        double mortgage = principal *
-                (monthlyInterestRate * Math.pow(1 + monthlyInterestRate, numberOfPayments)) /
-                (Math.pow(1 + monthlyInterestRate, numberOfPayments) - 1);
-        String mortgageValue = NumberFormat.getCurrencyInstance().format(mortgage);
-
-        System.out.println("Monthly Mortgage Payment is: "+ mortgageValue);
+        // For each loop
+        String[] fruits = {"Apple","Mango","Orange"};
+        // This is foreach loop like js
+        for (String fruit : fruits) {
+            System.out.println(fruit);
+        }
     }
 }
